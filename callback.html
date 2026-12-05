@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Car Warmup code</title>
+<style>body{font-family:-apple-system,sans-serif;text-align:center;padding:40px 16px}#c{font-size:22px;word-break:break-all;background:#f2f2f2;padding:16px;border-radius:10px}button{font-size:20px;padding:14px 28px;margin-top:20px;border-radius:10px;border:0;background:#1a73e8;color:#fff}</style></head>
+<body><h2 id="h">Your code</h2><div id="c"></div><button id="b">Copy</button><p>Paste this code into your chat.</p>
+<script>var p=new URLSearchParams(location.search),c=p.get('code'),e=p.get('error');
+if(e){document.getElementById('h').textContent='Tesla returned an error';document.getElementById('c').textContent=e+' '+(p.get('error_description')||'');document.getElementById('b').style.display='none'}
+else{document.getElementById('c').textContent=c||'(no code found)'}
+document.getElementById('b').onclick=function(){navigator.clipboard.writeText(c).then(function(){document.getElementById('b').textContent='Copied!'})};</script></body></html>
